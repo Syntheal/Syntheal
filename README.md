@@ -24,5 +24,5 @@ I'm a software engineer, that does modding in my free time.
 <br />
 
 #
-
-[![Syntheal GitHub stats](https://github-readme-stats.vercel.app/api?username=syntheal)](https://github.com/syntheal/github-readme-stats)
+### Stats
+![GitHub stats](https://github-stats-extended.vercel.app/api?username=syntheal&show_icons=true&hide_rank=true&theme=gruvbox)
