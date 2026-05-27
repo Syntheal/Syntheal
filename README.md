@@ -26,3 +26,8 @@ I'm a software engineer, that does modding in my free time.
 #
 ### Stats
 ![GitHub stats](https://github-stats-extended.vercel.app/api?username=syntheal&show_icons=true&hide_rank=true&theme=gruvbox)
+
+#
+### Contact me
+Gmail: madspoulsen240@gmail.com  
+Discord: https://discord.gg/vGdbVNzjsd
